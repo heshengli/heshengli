@@ -9,7 +9,6 @@
 ![Vue](https://img.shields.io/badge/Vue-2-4FC08D?logo=vuedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-南京 · 求职方向：全栈工程师 / .NET 架构（社招）
 
 ---
 
