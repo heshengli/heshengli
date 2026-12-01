@@ -51,9 +51,7 @@ AI 全栈工程师 / .NET 架构
 | **工程与运维** | Docker · Linux · Nginx · Windows Server + IIS · DevOps |
 | **行业域** | MES · MOM / MES / QMS / WMS / EMS / PMS · ISA-95 · 医疗 WMS · 数据中台 · 报表与标签打印 |
 
-## 联系我
 
-📧 74261727@qq.com　·　📍 南京　·　💼 全栈工程师 / .NET 架构（社招）
 
 ---
 
