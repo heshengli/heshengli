@@ -9,7 +9,7 @@
 ![Vue](https://img.shields.io/badge/Vue-2-4FC08D?logo=vuedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-
+AI 全栈工程师 / .NET 架构 
 ---
 
 ## 关于我
@@ -18,7 +18,7 @@
 - **ABP Framework 源码级掌握**：从技术选型、模块化拆分到团队落地；主导过公司级 ABP 改造，覆盖 MOM / MES / QMS / WMS / EMS / PMS / Report / Print 等 8 类核心系统
 - **微服务改造**：主导云平台「单体 → 微服务」改造，拆分为**约 10 个微服务模块**（Ocelot 网关 / Consul + Steeltoe 服务发现 / RabbitMQ / Redis）
 - **团队带教**：带过研发小组，周均 Code Review **5000+ 行 / 50+ 个 PR**
-- **AI 辅助编程**：把 AI 代码生成、重构、单测生成的实践沉淀成团队内部规范与提示词模板
+- **AI 辅助编程**：把 AI 代码生成、重构、单测生成的实践沉淀成团队内部规范与提示词模板，规范统一rules和Kills
 
 ## 向 ABP 官方反馈过的框架级缺陷
 
@@ -46,9 +46,10 @@
 | **后端** | .NET 6 / 8 / 10 · ABP Framework / ABP VNext · .NET Core Web API · Entity Framework · Dapper · Blazor |
 | **架构与中间件** | 微服务拆分 · Ocelot · IdentityServer4 · Consul + Steeltoe · Autofac · RabbitMQ · Redis · Memcached · SuperSocket · Nginx |
 | **数据库** | SQL Server · MySQL · PostgreSQL |
-| **前端** | Vue 2 · JavaScript · Vant / Ant Design / Element UI · HTML / CSS |
+| **前端** | Vue 2 · JavaScript · Vant / React /Ant Design / Element UI · HTML / CSS |
+| **移动** | MAUI / React Native 
 | **工程与运维** | Docker · Linux · Nginx · Windows Server + IIS · DevOps |
-| **行业域** | 光伏 MES · 电子 MES · MOM / MES / QMS / WMS / EMS / PMS · ISA-95 · 医疗 WMS · 数据中台 · 报表与标签打印 |
+| **行业域** | MES · MOM / MES / QMS / WMS / EMS / PMS · ISA-95 · 医疗 WMS · 数据中台 · 报表与标签打印 |
 
 ## 联系我
 
